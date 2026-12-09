@@ -1,7 +1,7 @@
 # Projects + uniqueness
 
-**Festus Mutuku / Hupesi.** Original verified inventory: **19 owned repos + 1
-public profile repo = 20**. **18 private + 2 public**. Private repo purpose
+**Festus Mutuku / Hupesi.** Current verified inventory: **18 owned repos + 1
+public profile repo = 19**. **17 private + 2 public**. Private repo purpose
 is explained without exposing source, secrets, customers, payments, private
 infrastructure, or private evidence. Uniqueness = verified feature/evidence in
 this repo + combination in this account, **not** claim to be first in market.
@@ -9,7 +9,6 @@ this repo + combination in this account, **not** claim to be first in market.
 | Repo | Private | Lang | What it does | What makes it distinctive |
 |---|---:|---|---|---|
 | `bless` | true | Liquidsoap | Radio + TV + music + art + remotion + fetcher + backups | backup: encrypted snapshot 2026-12-09T03:00:06Z |
-| `cit-voice-studio-docker` | true | Dockerfile | Private Docker CIT Voice Studio + encrypted data + restore | backup: cit-voice encrypted 2026-11-27T03:00:27Z |
 | `ffmpeg-custom` | true | Shell | Custom FFmpeg + Docker + installer + backups | feat: docker image |
 | `free-https-callback` | true | Python | Caddy + sslip.io HTTPS + secret-safe relay + Cloudflare + Gopher research | Repo-specific implementation + docs + backup |
 | `hupesi-rides-bot` | true | JavaScript | WhatsApp rides + errands + pay-later + M-Pesa + location + voice | Initial Hupesi Rides bot: WhatsApp chat+voice, pay-later, M-Pesa, live location/ETA, zapo buttons |
@@ -32,7 +31,7 @@ this repo + combination in this account, **not** claim to be first in market.
 ## Selected private + public project groups
 
 - **Payments + commerce:** `mpesa-hotspot-src`, `mpesa-hotspot-vps`, `hupesinsure`, `hupesi-rides-bot`, `free-https-callback`.
-- **Voice + audio + music:** `hupesi-tts`, `hupesi-tts-docker`, `cit-voice-studio-docker`, `swahili-tts-asr`, `mich-lyrics`, `bless`.
+- **Voice + audio + music:** `hupesi-tts`, `hupesi-tts-docker`, `swahili-tts-asr`, `mich-lyrics`, `bless`.
 - **Video + streaming + rendering + AI:** `ru-remotion`, `ptmgs`, `live-pitcher`, `starship-tv`, `mich-lyrics`, `ffmpeg-custom`, `liquidsoap-custom`.
 - **Infrastructure + recovery + networking:** `vps-recovery`, `warp-router`, `free-https-callback`, `hupesi-tts-docker`, `free-https-callback`.
 
